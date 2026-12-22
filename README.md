@@ -54,7 +54,7 @@ SQL | Python | Regulatory Reporting | Risk Data | Financial Analytics
 ### MTech AI and Machine Learning (2025-2027)
 
 ### **MOTILAL NEHRU NATIONAL INSTITUTE OF TECHNOLOGY, ALLAHABAD**
-### BTech BIOTECHNOLOGY(2016-2020)
+### BTech Biotechnology(2016-2020)
 
 
 ---

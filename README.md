@@ -1,49 +1,60 @@
 ## Portfolio
 
-I am a frontend engineer with an experience of over 5 years. I have hands on experienceworking with web frameworks and technologies. I have extensively worked on react and typescript for 3 years.
+I work at the intersection of Artificial Intelligence, Machine Learning and Financial Services, with 6+ years of experience across American Express and Wells Fargo.
+My expertise spans fraud detection, financial risk analytics, predictive modelling, model validation and data engineering. I enjoy translating complex data into intelligent solutions that improve decision-making and strengthen financial systems.
+Currently pursuing an M.Tech in AI & Machine Learning from BITS Pilani, with a focus on Generative AI, LLMs and applied machine learning.
+Passionate about building scalable, production-oriented AI solutions that solve real-world problems.
 
+
+Reach me at 
+✉️ :kashikayadav3247@gmail.com
 ---
 
 ## Skills
 
 <p align='left'>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/2048px-HTML5_logo_and_wordmark.svg.png" alt="html" width="40" height="40">
-  <img src='https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/1200px-CSS3_logo_and_wordmark.svg.png' alt="css" width="40" height="40">
-  <img src='https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png' height='30' width='auto' alt="js">
-   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/1280px-React-icon.svg.png" alt="react" width="auto" height="40"/>
-   <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/>
+  Machine Learning, Python,SQL,Data Science, Fraud Analysis
 </p>
 
 ---
 
 ## Experience
 
-### **SENIOR FRONTEND DEVELOPER**
-### MIRO
+### **Analyst, Credit and Fraud Risk**
+### AMERICAN EXPRESS
 
-Working with meetings and workshops team to provide best experience to faciltators and participants while running meetings . I worked on features like creating isolated environment for participants during meeting, providing them limited tools to collaborate and created navigation panel for facilitators to move participants to different slides
+→ Build and deploy fraud prevention pipelines protecting millions of real-time financial transactions across global markets
+→Developed AI-driven preventive checks within fraud risk model validation to proactively detect anomalies and prevent live-site incidents, feeding directly into production fraud-detection models.
+→ Designed and validated predictive models for transaction fraud detection using supervised ML algorithms, working closely with the Modelling team on variable logic and performance validation.
+→ Work end-to-end across data engineering, model development, validation and performance monitoring
+→ Collaborate cross-functionally with risk, product and engineering teams to implement controls in production
+→ 🏆 Recognised by American Express leadership for significant contribution to fraud risk controls — one of the first preventive control sets implemented at this scale
+Python | SQL | ML Frameworks | AWS | Azure | GCP | Tableau | Power BI
 
-### **FRONTEND DEVELOPER**
-### Booking.com
+### **Analytics Consultant**
+### WELLS FARGO
 
-Worked with packages team to build mobile website using React, typsecript and graphql. Developerd checkout process for package bookings. Migrated the old code in perl to react for desktop website.
+→ Delivered regulatory reporting analytics for CCAR (Comprehensive Capital Analysis and Review) and DFAST (Dodd-Frank Act Stress Testing) — US Federal Reserve mandated frameworks
+→ Built and maintained data pipelines supporting capital adequacy stress test reporting across large-scale financial datasets
+→ Ensured data accuracy and completeness for regulatory submissions with zero tolerance for error
+→ Collaborated with risk and finance teams to meet strict regulatory deadlines
+SQL | Python | Regulatory Reporting | Risk Data | Financial Analytics
 
-### **SOFTWARE DEVELOPER**
-### NAGARRO PVT, LTD
 
-Worked on java , hybris framework and promotion engine. Created registration process, order hostory for amway. Worked on emil notifications service for customers
+
+### **Data Science Intern**
+### Wells Fargo
+
+
 
 ---
 
 ## Education
+### **BITS PILANI**
+### MTech AI and Machine Learning (2025-2027)
 
-### **GURU NANAK DEV UNIVERSITY**
-### BTech Computer Science (2012- 2016)
-GPA 8.75
+### **MOTILAL NEHRU NATIONAL INSTITUTE OF TECHNOLOGY, ALLAHABAD**
+### BTech BIOTECHNOLOGY(2016-2020)
+
 
 ---
-
-### INTERESTS
-Apart from being a web developer, I do content creation. I make videos related to frontend and general tech.
-
-I enjoy being outdoors, so i go for run everyday. I love travelling to different countries and explore different cultures. When i am inside , i play guitar and sing in my free time.

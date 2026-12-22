@@ -31,7 +31,7 @@ Reach me at
 → 🏆 Recognised by American Express leadership for significant contribution to fraud risk controls — one of the first preventive control sets implemented at this scale
 Python | SQL | ML Frameworks | AWS | Azure | GCP | Tableau | Power BI
 
-### **Analytics Consultant**
+### **Analytics Consultant,Enterprise Analytics and Data Science**
 ### WELLS FARGO
 
 → Delivered regulatory reporting analytics for CCAR (Comprehensive Capital Analysis and Review) and DFAST (Dodd-Frank Act Stress Testing) — US Federal Reserve mandated frameworks
